@@ -63,6 +63,7 @@ section h3 {
   border: 1px solid #ddd;
   border-radius: 5px;
   background-color: #f9f9f9;
+  position: relative;
 }
 
 .activity-card h4 {
@@ -141,4 +142,58 @@ footer {
   margin-top: 30px;
   padding: 20px;
   color: #666;
+}
+
+.participants-section {
+  margin-top: 12px;
+  padding: 10px;
+  background-color: #e3eafc;
+  border-radius: 4px;
+  border: 1px solid #c5cae9;
+}
+
+.participants-section strong {
+  color: #1a237e;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.participants-section ul.participants-list {
+  margin-left: 0;
+  margin-bottom: 0;
+  color: #3949ab;
+  font-size: 15px;
+  list-style: none;
+  padding-left: 0;
+}
+
+.participants-section li.participant-item {
+  margin-bottom: 2px;
+  display: flex;
+  align-items: center;
+  list-style: none;
+}
+
+.participant-email {
+  flex: 1;
+}
+
+.delete-participant {
+  color: #c62828;
+  cursor: pointer;
+  margin-left: 8px;
+  font-size: 16px;
+  transition: color 0.2s;
+  user-select: none;
+}
+.delete-participant:hover {
+  color: #ff1744;
+}
+
+.participants-section.no-participants {
+  background-color: #f5f5f5;
+  color: #888;
+  border: 1px dashed #ccc;
+  font-style: italic;
+  padding: 8px 10px;
 }
